@@ -1,0 +1,4 @@
+condition,seed,test_fraction,source_rows,train_rows,test_rows,train_natural,train_attack,test_natural,test_attack
+full_data,42,0.2,15425,12340,3085,6950,5390,1738,1347
+exact_duplicates_removed,42,0.2,6068,4854,1214,3059,1795,765,449
+predictor_identical_rows_kept_together,42,0.2,15425,11178,4247,6949,4229,1739,2508

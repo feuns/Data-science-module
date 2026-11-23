@@ -1,0 +1,123 @@
+UKMNCT_IIoT_FDIA Preprocessing Audit
+=====================================
+
+Source: /home/gremlin/Desktop/masters/data-science/project/data/UKMNCT_IIoT_FDIA.csv
+Row count: 15425
+Column count: 31
+
+Column names:
+- http_response_body_len
+- dst_port
+- dns_rcode
+- dns_qclass
+- dns_qtype
+- src_port
+- http_resp_mime_types
+- http_request_body_len
+- conn_state
+- http_user_agent
+- ssl_issuer
+- ssl_subject
+- http_orig_mime_types
+- http_trans_depth
+- http_method
+- http_status_code
+- http_version
+- http_uri
+- ssl_cipher
+- ssl_version
+- ssl_resumed
+- ssl_established
+- proto
+- dns_rejected
+- dns_RA
+- dns_RD
+- dns_AA
+- service
+- dns_query
+- dst_ip_bytes
+- marker
+
+Data types:
+http_response_body_len    float64
+dst_port                  float64
+dns_rcode                 float64
+dns_qclass                float64
+dns_qtype                 float64
+src_port                  float64
+http_resp_mime_types      float64
+http_request_body_len     float64
+conn_state                float64
+http_user_agent           float64
+ssl_issuer                float64
+ssl_subject               float64
+http_orig_mime_types        int64
+http_trans_depth          float64
+http_method               float64
+http_status_code          float64
+http_version              float64
+http_uri                  float64
+ssl_cipher                float64
+ssl_version               float64
+ssl_resumed               float64
+ssl_established           float64
+proto                     float64
+dns_rejected              float64
+dns_RA                    float64
+dns_RD                    float64
+dns_AA                    float64
+service                   float64
+dns_query                 float64
+dst_ip_bytes              float64
+marker                        str
+
+Missing values:
+http_response_body_len    0
+dst_port                  0
+dns_rcode                 0
+dns_qclass                0
+dns_qtype                 0
+src_port                  0
+http_resp_mime_types      0
+http_request_body_len     0
+conn_state                0
+http_user_agent           0
+ssl_issuer                0
+ssl_subject               0
+http_orig_mime_types      0
+http_trans_depth          0
+http_method               0
+http_status_code          0
+http_version              0
+http_uri                  0
+ssl_cipher                0
+ssl_version               0
+ssl_resumed               0
+ssl_established           0
+proto                     0
+dns_rejected              0
+dns_RA                    0
+dns_RD                    0
+dns_AA                    0
+service                   0
+dns_query                 0
+dst_ip_bytes              0
+marker                    0
+
+Label counts (marker):
+marker
+Natural    8688
+Attack     6737
+
+Marker validation:
+- Natural marker present: yes
+- Natural confirmed as negative class: yes
+- Attack marker present: yes
+- Attack confirmed as positive class: yes
+
+Duplicate and repetition audit:
+- Exact duplicate records: 9357
+- Rows belonging to repeated predictor combinations: 10088
+- Unique predictor combinations: 6066
+- Predictor combinations with conflicting labels: 2
+- Records belonging to conflicting predictor combinations: 52

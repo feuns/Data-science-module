@@ -1,0 +1,8 @@
+metric,value
+row_count,15425
+column_count,31
+exact_duplicate_records,9357
+repeated_predictor_rows,10088
+unique_predictor_combinations,6066
+predictor_combinations_with_conflicting_labels,2
+records_in_conflicting_predictor_combinations,52
