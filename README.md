@@ -5,6 +5,8 @@ Dataset: UKMNCT_IIoT_FDIA, created by A K M Ahasan Habib, Mohammad Kamrul Hasan,
 > Habib, A. K. M. A., Hasan, M. K., Hassan, R., Islam, S., & Abbas, H. S. (2025). False data injection attack dataset for classification, identification, and detection for IIoT in Industry 5.0. *Data in Brief*, 61, 111692. https://doi.org/10.1016/j.dib.2025.111692
 > Dataset record: https://doi.org/10.5281/zenodo.14864902 (licence: Creative Commons Attribution 4.0 International). `data/UKMNCT_IIoT_FDIA.csv` is included unmodified; all analysis is my own.
 
+# Note
+You may have to create an /output folder if one isn't created
 
 ## Run the dashboard
 
